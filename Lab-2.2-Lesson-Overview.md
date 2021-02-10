@@ -5,3 +5,10 @@
 ### Clearing ARP in xubuntu vs Windows
 > In xubuntu you clear the arp cache by executing ‘sudo ip -s neigh flush all’ in the Command Prompt
 In windows you execute ‘arp -a’ to view and ‘arp -d’ to clear the arp cache.
+
+![TECHJOURNAL ARP CACHE](https://user-images.githubusercontent.com/78172218/107549010-52e97080-6b9d-11eb-8996-55a7c2f38f72.PNG)
+
+### How to stop/control number of pings
+> One problem I ran into in a previous lab was stopping a ping after I executed it. This lab I learned that you can stop a ping in the command prompt with "ctrl C" which translates to ^C in the command prompt line. You can also determine the amount of times you want to ping by setting a number before executing a ping. You do this by adding -c after the address, followed by the amount of times you want to ping. (-c3) for three pings.
+
+![TECHJOURNAL PING](https://user-images.githubusercontent.com/78172218/107549064-5f6dc900-6b9d-11eb-8e60-effdd93c5732.PNG)
