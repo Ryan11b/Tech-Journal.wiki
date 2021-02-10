@@ -12,7 +12,7 @@ Here is the installation and my first arp -a executed
 
 ![Del6](https://user-images.githubusercontent.com/78172218/107553327-a611f200-6ba2-11eb-8826-b325e1c8798b.PNG)
 
-* After pinging some addresses and re executing the arp -a command you can see how the ARP cache has changed 
+* After pinging some addresses and re executing the arp -a command you can see how the ARP cache has changed and now there are more locations and their MAC addresses stored. 
 
 ![Del7](https://user-images.githubusercontent.com/78172218/107553339-a90ce280-6ba2-11eb-8577-e8f7a9c33aca.PNG)
 
