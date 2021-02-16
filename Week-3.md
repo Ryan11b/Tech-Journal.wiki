@@ -1,0 +1,1 @@
+This week we used Wireshark to monitor ARP traffic and also started using Cisco packet tracer to build virtual networks.
