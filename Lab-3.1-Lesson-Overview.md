@@ -1,0 +1,4 @@
+# Lab 3.1 ARP Observation
+## We used Wireshark again to monitor ARP traffic on the network and learned how to utilize filters on the wireshark interface.
+### Applying Filters in Wireshark
+> There can be a lot of traffic being picked up by wireshark which can make finding what you're looking for difficult. Applying filters is an easier way to pinpoint the traffic that you might be looking for. I found it hard to lock in on the communications I was looking for initially because the network was being flooded with different arp requests. Shortening the scan of the network and applying filters to match what I was looking for helped narrow it down. 
