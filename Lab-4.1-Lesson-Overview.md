@@ -1,5 +1,5 @@
 #Lab 4.1 Simple Routing
-## In this lab we designated IP addresses to different PC's on a network, defined their gatewayy, and confirmed/monitored their connections in Cisco Packet Tracer.  Using Cisco Packet Tracer is actually a lot of fun, I enjoy it. I'm able to see the network in action, which has been helpful in understanding some of the processes that are happening within the network. Using the simulation mode within packet tracer and seeing the step by step process was a lot of help and I think will be a valuable tool moving forward.
+## In this lab we designated IP addresses to different PC's on a network, defined their gateway, and confirmed/monitored their connections in Cisco Packet Tracer.  Using Cisco Packet Tracer is actually a lot of fun, I enjoy it. I'm able to see the network in action, which has been helpful in understanding some of the processes that are happening within the network. Using the simulation mode within packet tracer and seeing the step by step process was a lot of help and I think will be a valuable tool moving forward.
 ### How to Set Gateway Addresses on a Workstation 
 > Select the PC -> Config -> Global Settings -> Input Gateway
 
