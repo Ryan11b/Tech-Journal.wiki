@@ -1,3 +1,3 @@
 # Tech Journal
 ## Class Journals
-*[[NET150]]
+*[[SYS150]]
