@@ -15,3 +15,7 @@
 
 ![TEchJourn Port on](https://user-images.githubusercontent.com/78172218/108755937-e3b53a00-7515-11eb-9315-d028296153f0.PNG)
 
+### Using Simulation Mode to Monitor Specific Packet Protocol
+> I went over how to use and edit filters in simulation mode in a previous lesson overview found [here](https://github.com/Ryan11b/Tech-Journal/wiki/Lab-4.1-Lesson-Overview), but the type of traffic I was looking for (HTTP) in this situation isn't under ipv4, its under Misc.
+
+![TJ Box](https://user-images.githubusercontent.com/78172218/108756904-24fa1980-7517-11eb-8868-c2dfc747b8de.PNG)
