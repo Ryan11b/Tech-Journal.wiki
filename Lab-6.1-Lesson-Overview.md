@@ -22,3 +22,10 @@
 >> You can check to make sure the version changed by going to config-> RIP
 
 ![techjournalrouterrip22](https://user-images.githubusercontent.com/78172218/110373561-9f4d9200-801d-11eb-9710-e39d6d5afae7.PNG)
+
+* Showing IP Route
+> ```show ip route```
+>> It looks like this 
+
+![Del1](https://user-images.githubusercontent.com/78172218/110374023-2a2e8c80-801e-11eb-85e3-0194c77bab7e.PNG)
+
