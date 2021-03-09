@@ -8,9 +8,15 @@
 ### RIP/Serial Hardware/Connection
 * This was our first experience configuring RIP in a router
 > Go to router-> Config-> RIP-> Add network address
+
 ![techrip](https://user-images.githubusercontent.com/78172218/110510392-26a80d80-80d1-11eb-8259-df8b33a4b0e5.PNG)
 
 * We also had to connect two routers, which required us to add hardware to them so that we could use the serial connections.
 > Go to router-> MAKE SURE ANY CONFIGURATIONS ARE SAVED-> Physical-> Power off router-> drag hardware to slot-> power router back on
+
 ![techserial1](https://user-images.githubusercontent.com/78172218/110510405-290a6780-80d1-11eb-9cc1-0044cce32abe.PNG)
 
+> There should now be serial ports available for connecting another router. They should appear under config-> Interface.
+>> Make sure that the clock rate is set the same for both routers
+
+![techserial2](https://user-images.githubusercontent.com/78172218/110510416-2ad42b00-80d1-11eb-8764-044807bcb618.PNG)
