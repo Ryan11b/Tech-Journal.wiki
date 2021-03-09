@@ -4,4 +4,13 @@
 
 ### Subnetting 
 * We created a [IP/Netmask converter](https://docs.google.com/spreadsheets/d/1DpJLVzIvs-qOd9arPvja8oZHZLgHbCpjTkTbkCz4kGE/edit#gid=0) in google sheets that came in handy when setting up/determining the first/last usable IP addresses and the broadcast addresses for our networks and also total/useful hosts.
-*  
+
+### RIP/Serial Hardware/Connection
+* This was our first experience configuring RIP in a router
+> Go to router-> Config-> RIP-> Add network address
+![techrip](https://user-images.githubusercontent.com/78172218/110510392-26a80d80-80d1-11eb-8259-df8b33a4b0e5.PNG)
+
+* We also had to connect two routers, which required us to add hardware to them so that we could use the serial connections.
+> Go to router-> MAKE SURE ANY CONFIGURATIONS ARE SAVED-> Physical-> Power off router-> drag hardware to slot-> power router back on
+![techserial1](https://user-images.githubusercontent.com/78172218/110510405-290a6780-80d1-11eb-9cc1-0044cce32abe.PNG)
+
