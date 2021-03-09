@@ -32,4 +32,4 @@
 
 ### Calculating Subnetting Schemes
 
-* I'm still learning this as we go, but your CIDR is determined by the size of the network and the amount of hosts. A /30 CIDR has room for 4 hosts, but you need to subtract 2 to get the number of usable hosts, because one is the network ID and one is the broadcast address I think. So that leaves two usable hosts. I'm hoping to get a better understanding of calculating everything soon. 
+* I'm still learning this as we go, but your CIDR is determined by the size of the network and the amount of hosts. A /30 CIDR has room for 4 IP's, but you need to subtract 2 to get the number of usable IP's, because one is the network ID and one is the broadcast address I think. So that leaves two usable hosts. I'm hoping to get a better understanding of calculating everything soon. 
