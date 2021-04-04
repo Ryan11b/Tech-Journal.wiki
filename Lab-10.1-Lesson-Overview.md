@@ -16,7 +16,7 @@
 
 ![show ip route](https://user-images.githubusercontent.com/78172218/113522995-10c42600-9573-11eb-98b8-629feb83ea2c.PNG)
 
-* This will show all your routes and advertised connections 
+* This will show all your routes and advertised connections, essentially a routing table 
 
 ![IP Routing Table](https://user-images.githubusercontent.com/78172218/113522997-13bf1680-9573-11eb-9144-9fb35a3814fd.PNG)
 
