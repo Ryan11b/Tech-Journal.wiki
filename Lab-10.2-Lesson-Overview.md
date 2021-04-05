@@ -1,4 +1,4 @@
 # Lab 10.2 Design a RIP v2 Network
-## In this lab we designed a RIP v2 network from the ground up. This lab was fun because it was a culmination of a lot of the things we've been learning. We had to subnet the networks based on their size and implement RIP 
+## In this lab we designed a RIP v2 network from the ground up. This lab was fun because it was a culmination of a lot of the things we've been learning. We had to subnet the networks based on their size and implement RIP v2 so they could communicate. I'm glad that I've been detailed in my journal submissions because I had to go back and look at some of the things that I haven't done in a few weeks and it was a lot easier to just look back at previous entries and have all the information I need there in one place. Everything I went back to double check was there, so there wasn't anything I had missed. After I completed the table of the network addresses it was all downhill, It didnt take me very long to get the whole thing up and running. It feels good when you get it all set up and go for your first few PDU test and they all work. 
 
- It was the first time that this journal has come in handy as well, I'm glad that I have it. I 
+ 
