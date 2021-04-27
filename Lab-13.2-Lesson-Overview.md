@@ -12,7 +12,7 @@
 ### Server Commands
 * Creating a Directory
 > ```mkdir``` followed by the name. Ex. ```mkdir week13```
->> ```cd``` followed by the directory name to change the working directory. Ex. ```cd week13```
+>> ```cd``` followed by the directory name to change the working directory. Ex. ```cd week13/```
 * Creating a HTML File in the Directory
 > ```echo``` (the contents of the file) ```> index.html```
 >> ```ls``` is used to list the files or directories in linux, so using this command while in the "week13" directory will list its files, in this case just the html document we've made.
