@@ -1,5 +1,5 @@
 # Lab 13.2 Clients and Servers
-## In this lab we worked in pairs switching between client and server 
+## In this lab we worked in pairs switching between client and server. We set up a basic web server in the command line, learned how to enable a firewall, and learned how to add ports for the firewall to allow. We captured the connections in wireshark and followed the tcp stream between client and server. We used ports 8000 and 1337. Port 1337 is a common target for malicious activity as it holds significance to hacker groups. 1337=LEET=ELITE.
 
 
 ### Client Commands
