@@ -9,8 +9,8 @@
 > Ping is a command used to test the connectivity to a  device or location either within or outside your network. This can be done easily typing the command "ping" followed by a IP or web address. 
 >> ex:  ping 192.168.0.1  or ping www.google.com
 * tracert
-> Tracert is a command that allows you to see each router encountered between your PC and the website you are trying to reach.
->> ex: tracert www.google.com
+> Tracert is a command that allows you to see each router encountered between your PC and the website you are trying to reach. ``` -h ``` allows you to set the number of hops.
+>> ex: ``` tracert -h 3 www.google.com ```
 * nslookup
 > This command is used to query the Domain Name System (DNS) to obtain things like the domain name/ip address mapping or any other specific DNS record. Run the command nslookup, you are then prompted with ">" type the address you are looking for following this prompt. 
  
