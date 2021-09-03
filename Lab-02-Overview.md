@@ -11,7 +11,7 @@
 ### **Adding New User to a Group**
 * Right Click New User->Add to Group (Can be used to escalate priviledge of user)
 
-### ***Creating a DNS Record***
+### **Creating a DNS Record**
 * DNS->DNS Manager->Expand Forward Lookup Zone->New Host (A or AAAA name)->Add the workstation name/IP->Check PTR
 ### **Reverse DNS**
 * DNS->DNS Manager->Reverse Lookup Zone->New Zone-> Add the Network ID-> Undo/ReCheck PTR record check boxes and refresh
