@@ -1,1 +1,2 @@
 # Introduction to Linux
+## In this lab we used CentOS to start setting up a DHCP Server. we used nmtui to configure the network settings and also learned a bunch of commands to navigate through the linux operating system.
