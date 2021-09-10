@@ -7,3 +7,7 @@
 * Save Changes - ``` Ctrl+O ```
 * Exit Nano - ``` Ctrl+X ```
 
+### Walkthrough
+
+* [Lab Instruction](https://drive.google.com/file/d/1shlUAR04CcrA6ZbRXgfY58uk0lZ-iZjZ/view?usp=sharing)
+* 
