@@ -10,4 +10,4 @@
 ### Walkthrough
 
 * [Lab Instruction](https://drive.google.com/file/d/1shlUAR04CcrA6ZbRXgfY58uk0lZ-iZjZ/view?usp=sharing)
-* [My Lab](https://drive.google.com/file/d/1shlUAR04CcrA6ZbRXgfY58uk0lZ-iZjZ/view?usp=sharing)
+* [My Lab](https://drive.google.com/file/d/1ScCmmEjQGD3UkavUGfk8p8VPPQgnYHzw/view?usp=sharing)
