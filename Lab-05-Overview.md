@@ -17,3 +17,7 @@ I plan to rely heavily on the lab instructions to help navigate through all the 
 ## Contacts for Assistance
 
 While I'm in class I know that I will be able to reach out to other students if I feel like I'm stuck on something. We also have a class discord so I could use that outside of class if something comes up, I also have access to student hours in case things are really not going well. My plan is to try to avoid help if possible and troubleshoot myself, but I feel comfortable asking for help if I can't figure something out.
+
+## Additional Resources Required
+
+I can't think of anything else that I really need at this point, if something comes up during my rebuilding phase I will write it down so that next time I can be more prepared.
