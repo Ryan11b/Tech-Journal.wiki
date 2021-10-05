@@ -10,8 +10,8 @@ We configured a mail server on CentOS 7 using Postfix/Dovecot. I became more con
 
 ## Resources Used to Complete Lab
 
-https://wiki.centos.org/HowTos/postfix
-https://netcorecloud.com/tutorials/install-centos-postfix/
+* https://wiki.centos.org/HowTos/postfix
+* https://netcorecloud.com/tutorials/install-centos-postfix/
 
 ## Lab Guide
 https://docs.google.com/document/d/1IVpMJTF6CFuVqXzBD1owsLtIJhfglBRTWoNfvRUkmbQ/edit?usp=sharing
