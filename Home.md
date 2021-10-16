@@ -4,5 +4,5 @@
 *[[SYS255]]
 
 ##
-[[CMDs]]
-[[Linux Notes]]
+* [[CMDs]]
+* [[Linux Notes]]
