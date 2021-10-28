@@ -28,3 +28,5 @@ In this assignment we accessed our apache web server access logs and learned how
 | Size of Object Returned to Client  | -  |
 | Browser Information  | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.54 Safari/537.36  |
 
+## Resources
+https://www.sumologic.com/blog/apache-access-log/
