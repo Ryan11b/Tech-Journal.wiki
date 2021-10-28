@@ -2,7 +2,8 @@
 
 In this assignment we accessed our apache web server access logs and learned how to read them. We separated some successful connections and unsuccessful connections as well as the meta data attached to them.
 
-![apachelog](https://user-images.githubusercontent.com/78172218/139296152-96a12016-860f-4409-af26-5e5833f6c8c2.PNG)
+![log updated](https://user-images.githubusercontent.com/78172218/139296776-72659a2c-3c00-465c-83a8-e91d2938ce68.PNG)
+
 
 ## Successful Connection
 
