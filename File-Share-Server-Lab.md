@@ -13,7 +13,15 @@
 
 * Add to domain ```add-computer –domainname *Domain Name* -Credential *Administrator account name* -restart –force```
 ![Figure1151-590x70](https://user-images.githubusercontent.com/78172218/139715513-b27e894a-1d21-456e-bc48-642ddb14bf39.jpg)
-
-
+ 
 
 ## Domain Controller Side
+
+### Use Server Manager to set up file server
+* Resource: [File Server Install and Configuration](https://drive.google.com/file/d/1Vzy1yiWQXnRuT8ewWT03NGK02WY9X1DA/view?usp=sharing)
+* Make sure you're adding the role to the right server
+
+### Creating Group Policies that Map Drives
+
+* Resource: [Creating New Shares](https://drive.google.com/file/d/1cyJlj_sc9coC9_4lOwCnFaeVSftnMRa1/view?usp=sharing)
+* Resource: [Mapping Drives using Group Policy](https://drive.google.com/file/d/1AoMf89lX316BReE6JYIdMSrS6bMVvbwo/view?usp=sharing)
