@@ -25,3 +25,4 @@
 
 * Resource: [Creating New Shares](https://drive.google.com/file/d/1cyJlj_sc9coC9_4lOwCnFaeVSftnMRa1/view?usp=sharing)
 * Resource: [Mapping Drives using Group Policy](https://drive.google.com/file/d/1AoMf89lX316BReE6JYIdMSrS6bMVvbwo/view?usp=sharing)
+* Resource: [My Lab](https://docs.google.com/document/d/1mzdoGXSuWsyvQtmL_-YAJMW1-ubzAQUUTTTisDariM0/edit?usp=sharing)
