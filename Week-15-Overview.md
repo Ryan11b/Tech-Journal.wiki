@@ -3,7 +3,7 @@
 
 * /etc/ansible/hosts is where you can make groups of systems and configuration changes.
 ![github](https://user-images.githubusercontent.com/78172218/145480838-b52a6aee-d66c-4ab2-ab90-925c923234c9.JPG)
-* The servers group I made are both my CentOS7 servers, so when I run a playbook and specify the servers group it will push it to everything under that group. In this case Frodo/Bilbo.
+* The servers group I made are both my CentOS7 servers, so when I run a playbook and specify the servers group it will push it to everything under that group. In this case Frodo/Bilbo. It's a lot like organizational units in active directory. You could make different groups and run different playbooks for each.
 
 
 # NGINX
